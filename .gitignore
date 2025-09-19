@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+instance/database.db
+*.egg-info/
+dist/
+build/
+
+# Flask stuff
+instance/
+*.log
+
+# Pytest cache
+.pytest_cache/
+
+# VSCode settings
+.vscode/
+
+# macOS
+.DS_Store
+
+# Other
+*.sqlite3
+*.db
+*.sqlite
